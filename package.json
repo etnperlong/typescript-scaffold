@@ -7,6 +7,7 @@
 		"dev": "bun run --watch src/index.ts",
 		"build": "bun build src/index.ts --outdir dist --target node",
 		"typecheck": "tsc --noEmit",
+		"test": "bun test",
 		"lint": "biome check --write .",
 		"lint:check": "biome check .",
 		"prepare": "husky"
@@ -19,7 +20,7 @@
 		"@commitlint/cli": "^21.1.0",
 		"@commitlint/config-conventional": "^21.1.0",
 		"@commitlint/types": "^21.1.0",
-		"@types/bun": "latest",
+		"@types/bun": "^1.3.14",
 		"@types/lodash-es": "^4.17.12",
 		"conventional-changelog-conventionalcommits": "^9.3.1",
 		"husky": "^9.1.7",

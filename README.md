@@ -1,6 +1,6 @@
 # TypeScript Scaffold
 
-A production-ready TypeScript project scaffold with Biome, Husky, commitlint, and lint-staged.
+A production-ready TypeScript project scaffold with Biome, Husky, commitlint, lint-staged, and bun:test.
 
 ## Stack
 
@@ -9,6 +9,7 @@ A production-ready TypeScript project scaffold with Biome, Husky, commitlint, an
 | **Bun** | Runtime & package manager |
 | **TypeScript** | Type-safe JavaScript (strict mode) |
 | **Biome** | Formatter + linter (replaces ESLint + Prettier) |
+| **bun:test** | Test runner |
 | **Husky** | Git hooks |
 | **lint-staged** | Run linters on staged files |
 | **commitlint** | Conventional Commits with mandatory emoji |
@@ -27,8 +28,13 @@ bun run dev
 | `bun run dev` | Run with watch mode |
 | `bun run build` | Build for production |
 | `bun run typecheck` | Type check without emitting |
+| `bun run test` | Run tests |
 | `bun run lint` | Lint & auto-fix |
 | `bun run lint:check` | Check without fixing |
+
+## CI
+
+GitHub Actions runs lint, typecheck, test, and build on every push and PR to `main`.
 
 ## Commit Convention
 

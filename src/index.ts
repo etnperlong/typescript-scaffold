@@ -1,5 +1,3 @@
-export function greet(name: string): string {
-	return `Hello, ${name}!`;
-}
+import { greet } from "./greet";
 
 console.log(greet("World"));
