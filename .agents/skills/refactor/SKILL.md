@@ -17,6 +17,8 @@ Refactor in small steps. Verify after each change.
    - Eliminate duplication: merge repeated code into shared utilities.
    - Simplify conditionals: early returns, guard clauses, lookup tables.
    - Improve naming: descriptive, consistent naming.
+   - Use `ast-grep` skill to find code patterns for refactoring.
+   - Use `typescript-advanced-types` skill to improve type definitions.
 3. Apply the change.
 4. Run `bun run lint && bun run typecheck && bun run test`.
 5. If any check fails, revert and report the failure reason.

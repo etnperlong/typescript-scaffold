@@ -13,6 +13,7 @@ Target a source file, read its exports, generate a `*.test.ts` file in `src/__te
 
 1. Read the target source file.
 2. Identify all exported functions and their signatures.
+   - Use `ast-grep` skill to find complex code paths that need test coverage.
 3. Create `src/__tests__/<module>.test.ts`.
 4. For each function, write a `describe` block with:
    - Happy path: normal input produces expected output.

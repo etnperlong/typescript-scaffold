@@ -9,6 +9,13 @@ description: Review TypeScript code for quality, correctness, and best practices
 
 Review staged or recent changes against the project checklist.
 
+## Workflow
+
+1. Load `ast-grep` skill for structural code analysis when needed.
+2. Run baseline checks: `bun run lint:check && bun run typecheck && bun run test`.
+3. Review staged or recent changes against the checklist below.
+4. Report findings using the output format.
+
 ## Checklist
 
 ### Correctness
@@ -20,6 +27,7 @@ Review staged or recent changes against the project checklist.
 - [ ] No `any` type. Use `unknown` with type guards.
 - [ ] Generics are bounded and meaningful.
 - [ ] No type assertions (`as`) without justification.
+- [ ] Leverage advanced types (conditional, mapped, template literals) when appropriate. Load `typescript-advanced-types` skill for guidance.
 
 ### Code Quality
 - [ ] Functions have single responsibility.

@@ -16,6 +16,7 @@ Reproduce, locate, fix, verify.
    - `bun run typecheck` for type errors.
    - `bun run dev` for runtime errors.
 2. **Locate**: Read the error message and stack trace. Find the originating file and line.
+   - Use `ast-grep` skill to search for similar code patterns if needed.
 3. **Analyze**: Check for common causes:
    - Type mismatch or missing null check.
    - Incorrect import path or missing export.

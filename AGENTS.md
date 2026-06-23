@@ -78,13 +78,16 @@ bun run lint:check && bun run typecheck && bun run test
 
 This project includes AI skills in `.agents/skills/`. Load and use them at these stages:
 
-| Stage                  | Skill         | Trigger                                  |
-| ---------------------- | ------------- | ---------------------------------------- |
-| Writing new code       | `write-test`  | After creating a new module or function  |
-| Cleaning up code       | `refactor`    | Before merging or when code feels complex |
-| Saving changes         | `commit`      | When ready to commit staged changes      |
-| Before merge / PR      | `code-review` | After completing a feature or fix        |
-| Something is broken    | `debug`       | When tests fail or runtime errors occur  |
+| Stage                  | Skill                     | Trigger                                        |
+| ---------------------- | ------------------------- | ---------------------------------------------- |
+| Writing new code       | `write-test`                | After creating a new module or function        |
+| Type-safe coding       | `typescript-advanced-types` | When implementing complex type logic           |
+| Code search/analysis   | `ast-grep`                  | When searching for code patterns or structures |
+| Cleaning up code       | `refactor`                  | Before merging or when code feels complex      |
+| Saving changes         | `commit`                    | When ready to commit staged changes            |
+| Before merge / PR      | `code-review`               | After completing a feature or fix              |
+| Something is broken    | `debug`                     | When tests fail or runtime errors occur        |
+| Tool setup             | `check-tools`               | Before using external tools like ast-grep      |
 
 To use a skill, load it and follow its workflow:
 
