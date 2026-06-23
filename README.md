@@ -1,6 +1,6 @@
 # TypeScript Scaffold
 
-A production-ready TypeScript project scaffold with Biome, Husky, commitlint, lint-staged, and bun:test.
+A production-ready TypeScript project scaffold with AI agent configuration for enhanced/vibe development workflow.
 
 ## Stack
 
@@ -14,12 +14,26 @@ A production-ready TypeScript project scaffold with Biome, Husky, commitlint, li
 | **lint-staged** | Run linters on staged files |
 | **commitlint** | Conventional Commits with mandatory emoji |
 
+## AI Components
+
+- **`AGENTS.md`** — Project-level rules for AI coding agents (code conventions, commit format, verification gates).
+- **`.agents/skills/`** — Specialized AI skills for common development tasks.
+
 ## Quick Start
 
 ```bash
 bun install
 bun run dev
 ```
+
+And talk to your AI coding agent:
+
+```
+> Load skill: write-test
+> I need tests for src/greet.ts
+```
+
+The agent will follow the skill's workflow and project conventions defined in `AGENTS.md`.
 
 ## Scripts
 
