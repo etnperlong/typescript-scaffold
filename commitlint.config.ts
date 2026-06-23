@@ -61,10 +61,11 @@ export default {
 				"emoji-required": (parsed: { header: string | null }) => {
 					const header = parsed.header ?? "";
 					const emojiPattern = new RegExp(`^(?:${allEmojis})\\s`);
-					if (!emojiPattern.test(header)) {
+					const dependabotPattern = /^deps(-dev)?:\s/;
+					if (!emojiPattern.test(header) && !dependabotPattern.test(header)) {
 						return [
 							false,
-							"commit message must start with an emoji (e.g. ✨ feat: ...)",
+							"commit message must start with an emoji (e.g. ✨ feat: ...) or use Dependabot format (e.g. deps: ...)",
 						];
 					}
 					return [true];
